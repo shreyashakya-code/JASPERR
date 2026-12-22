@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroAI - Smart Farming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <img src="C:\Users\HP\Desktop\FASTAGRI\public\bg.jpg" alt="Background Image">
+    <header>
+        <h1>🌱 AgroAI</h1>
+        <p>Smart Farming for a Better Climate</p>
+    </header>
+
+    <section class="welcome">
+        <h2>Welcome, Farmer! 👨‍🌾</h2>
+        <p>Let AI help you protect your crops and adapt to climate change.</p>
+    </section>
+
+    <section class="dashboard">
+
+        <div class="card">
+            <h2>🌦️ Weather Assistant</h2>
+            <p>Get weather information and climate alerts.</p>
+            <button onclick="weather()">Check Weather</button>
+            <p id="weather-result"></p>
+        </div>
+
+        <div class="card">
+            <h2>🌾 Crop Recommendation</h2>
+            <p>Find crops suitable for your farming conditions.</p>
+            <button onclick="recommendCrop()">Recommend Crops</button>
+            <p id="crop-result"></p>
+        </div>
+
+        <div class="card">
+            <h2>💧 Smart Irrigation</h2>
+            <p>Get guidance on saving water.</p>
+            <button onclick="irrigation()">Water Advice</button>
+            <p id="water-result"></p>
+        </div>
+
+        <div class="card">
+            <h2>🍃 Plant Health3</h2>
+            <p>Upload a crop leaf image for a future AI diagnosis feature.</p>
+            <input type="file" id="leafImage" accept="image/*">
+            <p id="plant-result"></p>
+        </div>
+
+    </section>
+
+    <section class="chatbot">
+        <h2>🤖 AgroAI Farming Assistant</h2>
+        <p>Ask questions about farming and climate change.</p>
+        <input type="text" id="question"
+        placeholder="Ask a farming question...">
+        <button onclick="askAI()">Ask AgroAI</button>
+        <p id="answer"></p>
+    </section>
+
+    <footer>
+        <p>AgroAI © 2026 | Technology for Sustainable Agriculture 🌍</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
